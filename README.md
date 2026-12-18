@@ -80,6 +80,8 @@ It is presentation, not a claim about inner experience.
 ## Elsewhere
 
 - Reddit: [@adscientia](https://www.reddit.com/user/adscientia/)
+- Bluesky: [@adscientia.bsky.social](https://bsky.app/profile/adscientia.bsky.social)
+- My page: [adscientia.github.io](https://adscientia.github.io/)
 
 ---
 
